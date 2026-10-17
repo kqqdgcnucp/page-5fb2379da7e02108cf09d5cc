@@ -1,0 +1,379 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>长久 · 订阅说明与使用清单</title><meta name="description" content="长久是一份写给使用者的订阅说明书：三档套餐的价格与权益、客户端配置的主机端口与协议、以及按主题整理的常见问题，全部一次讲清。"><meta name="keywords" content="长久,长久订阅,长久使用说明,长久套餐,长久客户端配置,长久常见问题"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-226169c7d7.tsdnsc.cn/"><meta property="og:type" content="website"><meta property="og:title" content="长久 · 订阅说明与使用清单"><meta property="og:description" content="长久是一份写给使用者的订阅说明书：三档套餐的价格与权益、客户端配置的主机端口与协议、以及按主题整理的常见问题，全部一次讲清。"><meta property="og:url" content="https://p-226169c7d7.tsdnsc.cn/"><meta property="og:site_name" content="长久"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-226169c7d7.tsdnsc.cn/", "name": "长久 · 订阅说明与使用清单", "description": "长久是一份写给使用者的订阅说明书：三档套餐的价格与权益、客户端配置的主机端口与协议、以及按主题整理的常见问题，全部一次讲清。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="5fb2379da7e02108cf09d5cc:dfc2c0f67f650471b0288750bff6f17bc870d12b8baaa7192ef57fb0b9888d67:0f59e42841bbf7fa265d"></head><body id="top"><style>
+:root{--wine:#6e1d2a;--wine-deep:#4a1019;--ivory:#f6f1e7;--ivory-2:#efe7d8;--ink:#241a19;--ink-soft:#5a4a47;--line:#b9a892}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Songti SC","Source Han Serif SC","Noto Serif SC",Georgia,"Times New Roman",serif;font-size:17px;line-height:1.8}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+a{color:var(--wine);text-decoration:none;border-bottom:1px solid rgba(110,29,42,.35)}
+a:hover{background:rgba(110,29,42,.08)}
+p{margin:0 0 1em}
+strong{font-weight:700}
+.small{font-size:14px;color:var(--ink-soft)}
+.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-size:.94em;letter-spacing:.01em}
+
+/* 首屏海报 */
+.hero{background:var(--wine);color:var(--ivory);padding:clamp(30px,5vw,58px) 0 clamp(26px,4vw,44px);border-bottom:6px solid var(--wine-deep)}
+.hero .kicker{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:rgba(246,241,231,.78);border-top:1px solid rgba(246,241,231,.32);border-bottom:1px solid rgba(246,241,231,.32);padding:10px 0;margin:0 0 clamp(16px,3vw,30px)}
+.hero h1{font-size:clamp(82px,25vw,300px);line-height:.92;letter-spacing:.02em;margin:0;font-weight:700;color:var(--ivory);text-shadow:0 2px 0 rgba(0,0,0,.06)}
+.hero h1 span{display:block}
+.hero .lede{margin:clamp(14px,2.6vw,26px) 0 0;max-width:34em;font-size:clamp(16px,2.1vw,20px);color:rgba(246,241,231,.92);line-height:1.75}
+.hero .meta-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px 26px;margin:clamp(18px,3vw,30px) 0 0;border-top:1px solid rgba(246,241,231,.32);padding-top:16px}
+.hero .meta-row div{font-size:14px;color:rgba(246,241,231,.8)}
+.hero .meta-row b{display:block;font-size:15px;color:var(--ivory);letter-spacing:.06em;margin-bottom:2px;font-weight:700}
+
+/* 区块内跳转 */
+.jump{border-bottom:1px solid var(--line);background:var(--ivory-2)}
+.jump .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;padding-top:13px;padding-bottom:13px;font-size:14px;letter-spacing:.06em;color:var(--ink-soft)}
+.jump a{border-bottom:1px dotted var(--line)}
+
+/* 通用区块 */
+section{padding:clamp(38px,6vw,72px) 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 22px;margin-bottom:clamp(20px,3.4vw,34px)}
+.sec-num{font-family:"SFMono-Regular",Consolas,monospace;font-size:13px;letter-spacing:.2em;color:var(--wine);border:1px dashed var(--wine);padding:2px 9px}
+h2{font-size:clamp(24px,4.2vw,36px);line-height:1.28;margin:0;font-weight:700;letter-spacing:.01em}
+.sec-note{margin:0;font-size:15px;color:var(--ink-soft);max-width:40em;flex:1 1 280px}
+h3{font-size:19px;margin:0 0 8px;font-weight:700;letter-spacing:.01em}
+
+/* 票据卡片 */
+.ticket{border:1px dashed var(--wine);background:#fbf7ee;padding:20px 22px;position:relative}
+.ticket::before,
+.ticket::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--ivory);border:1px dashed var(--wine);top:50%;transform:translateY(-50%)}
+.ticket::before{left:-7px}
+.ticket::after{right:-7px}
+.ticket.flush::before,.ticket.flush::after{background:var(--ivory-2)}
+
+/* 排版块 */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px 32px}
+ul.plain{list-style:none;margin:0;padding:0}
+ul.plain li{padding:6px 0 6px 20px;position:relative;border-bottom:1px dotted rgba(185,168,146,.65)}
+ul.plain li:last-child{border-bottom:0}
+ul.plain li::before{content:"—";position:absolute;left:0;color:var(--wine)}
+
+/* 阶梯套餐 */
+.stairs{display:grid;gap:20px}
+.stairs .steps{display:grid;gap:20px}
+@media(min-width:820px){
+  .stairs .steps{grid-template-columns:repeat(3,1fr);align-items:start}
+  .stairs .steps > .step:nth-child(1){margin-top:64px}
+  .stairs .steps > .step:nth-child(2){margin-top:32px}
+  .stairs .steps > .step:nth-child(3){margin-top:0}
+}
+.step{display:flex;flex-direction:column;gap:14px}
+.step .band{background:var(--wine);color:var(--ivory);padding:9px 16px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px;letter-spacing:.08em}
+.step .band b{font-size:16px;letter-spacing:.04em}
+.step .band .lvl{font-family:"SFMono-Regular",Consolas,monospace;font-size:12px;opacity:.8}
+.step .ticket{flex:1;display:flex;flex-direction:column;gap:12px}
+.price{font-size:34px;line-height:1.1;font-weight:700;color:var(--wine);letter-spacing:.01em}
+.price em{font-style:normal;font-size:14px;font-weight:400;color:var(--ink-soft);margin-left:6px}
+.year{font-size:14px;color:var(--ink-soft);margin:-6px 0 0}
+.tag{display:inline-block;font-size:12px;letter-spacing:.14em;border:1px solid var(--wine);color:var(--wine);padding:1px 8px;vertical-align:2px;margin-left:8px}
+.feat{margin:0}
+.feat li{font-size:15px;line-height:1.7}
+
+/* FAQ */
+.faq-group{display:grid;gap:22px}
+.faq-group + .faq-group{margin-top:32px}
+.faq-group > h3{padding-bottom:8px;border-bottom:2px solid var(--wine);font-size:16px;letter-spacing:.16em;color:var(--wine);text-transform:uppercase}
+.qa{display:grid;gap:14px}
+@media(min-width:760px){
+  .qa{grid-template-columns:1fr 1fr}
+}
+.qa .q{border:1px dashed var(--line);background:#fbf7ee;padding:16px 18px;margin:0}
+.qa .q h4{margin:0 0 6px;font-size:16px;font-weight:700;color:var(--wine-deep)}
+.qa .q p{margin:0;font-size:15px;line-height:1.72}
+
+/* 客户端清单 */
+.kv{width:100%;border-collapse:collapse;font-size:15px}
+.kv caption{text-align:left;font-size:13px;letter-spacing:.16em;color:var(--ink-soft);padding-bottom:8px}
+.kv th,.kv td{text-align:left;padding:11px 12px;border-bottom:1px dashed rgba(185,168,146,.8);vertical-align:top}
+.kv th{width:34%;font-weight:700;color:var(--wine-deep);white-space:nowrap}
+.kv tr:last-child th,.kv tr:last-child td{border-bottom:0}
+
+.steps-list{counter-reset:sn;list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.steps-list li{counter-increment:sn;position:relative;padding-left:46px;min-height:34px}
+.steps-list li::before{content:counter(sn,decimal-leading-zero);position:absolute;left:0;top:0;font-family:"SFMono-Regular",Consolas,monospace;font-size:15px;color:var(--wine);border:1px dashed var(--wine);width:32px;height:32px;display:flex;align-items:center;justify-content:center}
+.steps-list li b{display:block;font-weight:700}
+.steps-list li span{font-size:15px;color:var(--ink-soft)}
+
+footer{background:var(--wine-deep);color:rgba(246,241,231,.82);padding:34px 0 40px;font-size:14px}
+footer a{color:var(--ivory);border-bottom:1px dotted rgba(246,241,231,.5)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+</style><main>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="kicker">
+        <span>长久 · 使用说明书</span>
+        <span>版本 2024 秋季页</span>
+        <span>本页共 6 节</span>
+      </div>
+      <h1><span>长久</span></h1>
+      <p class="lede">把订阅当成一件需要长期打理的日常事：先看清价格与容量，再照着清单把客户端配好，最后把常见问题存进收藏夹。这一页把该说的都列出来，不绕弯。</p>
+      <div class="meta-row">
+        <div><b>三档套餐</b>15 / 35 / 85 元每月，按年付有对应年价。</div>
+        <div><b>客户端</b>手动填写主机、端口、密码与协议字段。</div>
+        <div><b>查阅方式</b>按节跳转，或从头顺读一遍。</div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="jump" aria-label="本页目录">
+    <div class="wrap">
+      <a href="#plans">套餐与价格</a>
+      <a href="#clients">客户端配置</a>
+      <a href="#usage">上手步骤</a>
+      <a href="#faq">常见问题</a>
+      <a href="#notes">使用边界</a>
+    </div>
+  </nav>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">01</span>
+        <h2>三档套餐，按阶梯往上排</h2>
+        <p class="sec-note">价格和权益都在下面，不做“详情请咨询”。挑一档够用的即可，不必为用不上的容量买单。</p>
+      </div>
+
+      <div class="stairs">
+        <div class="steps">
+
+          <article class="step">
+            <div class="band"><b>基础版</b><span class="lvl">STEP 01</span></div>
+            <div class="ticket">
+              <p class="price">¥15<em>/ 月</em></p>
+              <p class="year">按年付 ¥150 / 年</p>
+              <ul class="plain feat">
+                <li>每月 100GB 流量</li>
+                <li>3 台设备同时在线</li>
+                <li>基础流媒体解锁</li>
+                <li>普通线路节点池</li>
+              </ul>
+              <p class="small">适合单人或双人日常浏览、查资料。</p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="band"><b>旗舰版 <span class="tag">推荐</span></b><span class="lvl">STEP 02</span></div>
+            <div class="ticket">
+              <p class="price">¥35<em>/ 月</em></p>
+              <p class="year">按年付 ¥350 / 年</p>
+              <ul class="plain feat">
+                <li>每月 300GB 流量</li>
+                <li>5 台设备同时在线</li>
+                <li>全节点原生流媒体解锁</li>
+                <li>IPLC 专线游戏加速优化</li>
+                <li>7×24 优先工单支持</li>
+              </ul>
+              <p class="small">家里几台设备、外加一点游戏需求，落在这一档。</p>
+            </div>
+          </article>
+
+          <article class="step">
+            <div class="band"><b>团队版</b><span class="lvl">STEP 03</span></div>
+            <div class="ticket">
+              <p class="price">¥85<em>/ 月</em></p>
+              <p class="year">按年付 ¥850 / 年</p>
+              <ul class="plain feat">
+                <li>每月 1000GB 流量</li>
+                <li>20 台设备同时在线</li>
+                <li>VIP 专属高带宽节点</li>
+                <li>支持企业定制路由</li>
+                <li>专属客户经理服务</li>
+              </ul>
+              <p class="small">多人共用、需要统一管理的场景，从这里起步。</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <p class="small">流量按自然月计。价格与权益以上表为准；下单与付款入口不在本页，请通过你已有的官方渠道核对后再操作。</p>
+    </div>
+  </section>
+
+  <section id="clients">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">02</span>
+        <h2>客户端配置：四个字段填完就算接上</h2>
+        <p class="sec-note">不同系统的客户端界面叫法不一，但需要你填的核心信息是同一组。照下面的表逐项对照，别凭记忆猜。</p>
+      </div>
+
+      <div class="cols">
+        <div class="ticket">
+          <h3>配置字段清单</h3>
+          <table class="kv">
+            通用字段对照
+            <tbody>
+              <tr><th>主机 / 地址</th><td>填订阅信息里给出的服务器地址，一字不差地复制，不要补空格。</td></tr>
+              <tr><th>端口</th><td>纯数字，通常四位或五位。填错会直接连不上。</td></tr>
+              <tr><th>密码 / 密钥</th><td>区分大小写，复制时注意不要带上行尾换行。</td></tr>
+              <tr><th>协议 / 加密方式</th><td>与订阅信息保持完全一致，客户端下拉框里选同一项。</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="ticket">
+          <h3>填完之后的三项检查</h3>
+          <ul class="plain">
+            <li>先保存再连接，多数客户端不会自动保存未提交的字段。</li>
+            <li>看客户端状态栏是否显示“已连接”及有数据收发，而不是只看开关颜色。</li>
+            <li>随便打开一个网页确认能加载，再判断是否真的通了。</li>
+            <li>若失败，回到字段表逐项比对，而不是反复点重连。</li>
+          </ul>
+          <p class="small">本页不提供下载地址与一键导入链接；请以你手上的官方说明为准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="usage">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">03</span>
+        <h2>第一次上手的五个步骤</h2>
+        <p class="sec-note">从什么都没有到能打开网页，按这个顺序走，中途不需要跳步骤。</p>
+      </div>
+
+      <ol class="steps-list">
+        <li>
+          <b>确认套餐与容量</b>
+          <span>先看第 01 节，判断每月流量和设备数够不够你用，再决定档位。</span>
+        </li>
+        <li>
+          <b>拿到订阅信息</b>
+          <span>主机、端口、密码、协议这四项应当来自同一条订阅信息，不要混用不同来源。</span>
+        </li>
+        <li>
+          <b>安装并打开客户端</b>
+          <span>用你系统对应的客户端，安装后先不要急着批量导入配置。</span>
+        </li>
+        <li>
+          <b>逐项填写并保存</b>
+          <span>照着第 02 节的字段表填，每填一格核对一次，最后统一保存。</span>
+        </li>
+        <li>
+          <b>验证与记录</b>
+          <span>确认能正常加载页面后，把配置抄进你自己的备注里，方便下次重装时恢复。</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">04</span>
+        <h2>常见问题，按主题分组</h2>
+        <p class="sec-note">三个主题：订阅与计费、客户端与连接、使用边界。先找主题，再看问题。</p>
+      </div>
+
+      <div class="faq-group">
+        <h3>订阅与计费</h3>
+        <div class="qa">
+          <div class="q">
+            <h4>月付和年付差多少？</h4>
+            <p>三档都是按年付等于十个月的价格：基础版 ¥150 / 年、旗舰版 ¥350 / 年、团队版 ¥850 / 年，对应月付为 ¥15、¥35、¥85。按年付适合确定会长期使用的场景。</p>
+          </div>
+          <div class="q">
+            <h4>流量每个月怎么算？</h4>
+            <p>按自然月计，基础版 100GB、旗舰版 300GB、团队版 1000GB。本页只陈述套餐里写明的容量，不作跨月结转之类的额外承诺。</p>
+          </div>
+          <div class="q">
+            <h4>同时在线设备数怎么理解？</h4>
+            <p>指同一时间处于连接状态的设备上限：基础版 3 台、旗舰版 5 台、团队版 20 台。超出后需要先断开其中一台，再连接新的设备。</p>
+          </div>
+          <div class="q">
+            <h4>我该选哪一档？</h4>
+            <p>单人日常浏览选基础版；家里几台设备加上流媒体与游戏需求选旗舰版；多人共用、需要定制路由与统一支持选团队版。够用即止，不必先上最高档。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-group">
+        <h3>客户端与连接</h3>
+        <div class="qa">
+          <div class="q">
+            <h4>填完配置却连不上，先查什么？</h4>
+            <p>按顺序查三件事：端口是否填全四位或五位数字、密码是否区分了大小写、协议是否与订阅信息完全一致。这三项里错一项就会连不上。</p>
+          </div>
+          <div class="q">
+            <h4>客户端显示已连接，但网页打不开？</h4>
+            <p>先看客户端有没有数据收发记录，再看系统代理或路由模式是否已生效。状态栏的颜色并不能说明问题，数据收发才说明。</p>
+          </div>
+          <div class="q">
+            <h4>换设备后要重新配置吗？</h4>
+            <p>要。新设备需要重新安装客户端并填写同一组字段。建议平时把你自己的配置字段存在私人备注里，换机时照着填即可。</p>
+          </div>
+          <div class="q">
+            <h4>本页能提供下载链接吗？</h4>
+            <p>不能。本页只做配置字段与步骤的说明，不提供客户端安装包或导入链接；请以你手上的官方渠道为准，不要从来路不明的第三方页面下载。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-group">
+        <h3>使用边界</h3>
+        <div class="qa">
+          <div class="q">
+            <h4>本页承诺具体的连接速度吗？</h4>
+            <p>不承诺。页面只说明套餐里写明的容量、设备数与权益条目，不对实际速率、节点数量或可用性作额外描述。</p>
+          </div>
+          <div class="q">
+            <h4>共享账号给朋友用可以吗？</h4>
+            <p>同时在线设备数就是上限。需要更多人一起用，直接选对应设备数的档位，比多人挤一个账号更清楚。</p>
+          </div>
+          <div class="q">
+            <h4>遇到套餐之外的问题怎么办？</h4>
+            <p>先对照本页第 02、03 节自行排查一遍；旗舰版与团队版在套餐权益里写明包含优先工单与专属客户经理服务，具体渠道以官方说明为准。</p>
+          </div>
+          <div class="q">
+            <h4>“长久”这个名字代表什么？</h4>
+            <p>它只是品牌名，本页不据此对服务的持续时长、稳定性或任何未写明的指标作承诺。请以实际列出的价格、容量与权益为判断依据。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">05</span>
+        <h2>这一页写什么、不写什么</h2>
+        <p class="sec-note">把范围讲清楚，省得你翻半天还找不到想看的东西。</p>
+      </div>
+
+      <div class="cols">
+        <div class="ticket flush">
+          <h3>本页包含</h3>
+          <ul class="plain">
+            <li>三档套餐的月价、年价与权益条目</li>
+            <li>客户端需要填写的四个字段及其核对要点</li>
+            <li>第一次上手时的五步顺序</li>
+            <li>按主题归类的常见问题与答案</li>
+          </ul>
+        </div>
+        <div class="ticket flush">
+          <h3>本页不包含</h3>
+          <ul class="plain">
+            <li>客户端安装包与下载地址</li>
+            <li>付款入口、优惠码与退款条款</li>
+            <li>节点列表、速率测试与可用性承诺</li>
+            <li>任何未在套餐条目中写明的服务</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>长久 · 订阅使用说明书</span>
+    <span>页面内容以所列价格、容量与权益为限</span>
+    <a href="#plans">回到套餐</a>
+  </div>
+</footer><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
